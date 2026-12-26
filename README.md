@@ -7,6 +7,7 @@
   It reads your project, edits files, runs commands and tests, and shows you every change.</p>
 
   <p>
+    <a href="https://www.npmjs.com/package/shannon-ai"><img alt="npm" src="https://img.shields.io/npm/v/shannon-ai?color=ff1744&label=npm"></a>
     <a href="https://github.com/Shannon-Tool/shannon-cli/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Shannon-Tool/shannon-cli?color=22c55e"></a>
     <a href="https://github.com/Shannon-Tool/shannon-cli/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Shannon-Tool/shannon-cli/actions/workflows/ci.yml/badge.svg"></a>
     <img alt="Linux, macOS, Windows" src="https://img.shields.io/badge/runs_on-Linux_%C2%B7_macOS_%C2%B7_Windows-5b5fef">
@@ -27,6 +28,15 @@
 
 ## Install
 
+```bash
+npm install -g shannon-ai
+```
+
+`pnpm add -g shannon-ai` and `bun add -g shannon-ai` work too. The package runs no install script and downloads only the program for your system.
+
+<details>
+<summary><b>Without Node.js</b></summary>
+
 Linux, macOS and Git Bash:
 
 ```bash
@@ -40,6 +50,8 @@ irm https://github.com/Shannon-Tool/shannon-cli/releases/latest/download/install
 ```
 
 Both check the download against its SHA-256 checksum and install to `~/.shannon/bin`. You can also take an archive from the [releases](https://github.com/Shannon-Tool/shannon-cli/releases).
+
+</details>
 
 | System                 | Processors           |
 | ---------------------- | -------------------- |
@@ -60,8 +72,6 @@ You need a [SHANNON account](https://shannon-ai.com). There are two ways to conn
 
 - **Browser:** `shannon auth login` shows a short code and opens a page where you approve this computer.
 - **API key:** create one in [Keys & usage](https://shannon-ai.com/docs/console), then run `shannon auth login --method key`, or set `SHANNON_API_KEY`. If SHANNON was already running when you set it, run `shannon service restart` once.
-
-If the browser way tells you it isn't available yet, use an API key.
 
 Then say what you want:
 
