@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+dist/
+.turbo/
+.cache/
+.env
+.env.local
+.idea/
+.vscode/
+coverage/
+logs/
+tmp/
+/artifacts/
+*.bun-build
+*.tsbuildinfo
+# The parent repository ignores models/ (model files); here it is source code.
+!models/

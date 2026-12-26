@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, billing and API questions
+    url: https://shannon-ai.com/support
+    about: Our support answers here, not in public issues.
+  - name: Security problem
+    url: https://github.com/Shannon-Tool/shannon-cli/blob/main/SECURITY.md
+    about: Please report it privately.

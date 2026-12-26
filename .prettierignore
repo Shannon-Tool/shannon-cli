@@ -1,0 +1,4 @@
+packages/client/src/generated/
+packages/client/src/*/generated/
+packages/core/src/provider-packages.generated.ts
+packages/core/src/plugin/skill/shannon/

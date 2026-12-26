@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "version": "1.0.0",
+  "private": true,
+  "name": "@shannon/sdk",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./effect": "./src/effect/index.ts",
+    "./environment": "./src/environment/index.ts",
+    "./environment/effect": "./src/environment/effect.ts",
+    "./workerd": "./src/workerd.ts",
+    "./workerd/effect": "./src/effect/workerd.ts"
+  },
+  "scripts": {
+    "build": "bun run script/build.ts",
+    "test": "bun run ../core/script/test.ts --timeout=5000",
+    "typecheck": "bun check --no-script -b",
+    "typecheck:tsc": "tsc -b",
+    "verify:package": "bun run script/verify-package.ts"
+  },
+  "dependencies": {
+    "@shannon/client": "workspace:*",
+    "@shannon/core": "workspace:*",
+    "@shannon/plugin": "workspace:*",
+    "@shannon/schema": "workspace:*",
+    "@shannon/server": "workspace:*",
+    "@shannon/util": "workspace:*",
+    "effect": "catalog:"
+  },
+  "devDependencies": {
+    "@shannon/ai": "workspace:*",
+    "@shannon/httpapi-codegen": "workspace:*",
+    "@shannon/protocol": "workspace:*",
+    "@tsconfig/bun": "catalog:",
+    "@types/bun": "catalog:",
+    "@typescript/native": "catalog:"
+  }
+}
